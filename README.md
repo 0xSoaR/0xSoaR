@@ -111,5 +111,3 @@ class BlockchainDeveloper:
 <i>Fastest reply on Telegram. I answer in English and Russian.</i>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14F195,100:9945FF&height=120&section=footer" width="100%" alt="footer" />
