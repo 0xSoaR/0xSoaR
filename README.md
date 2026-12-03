@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://4kwallpapers.com/images/walls/thumbs_3t/27986.jpg"/>
+
 <a href="https://github.com/0xSoaR">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=14F195&center=true&vCenter=true&width=900&lines=I+build+bots+that+beat+the+block.;Solana+%C2%B7+NFT+%C2%B7+DeFi+infrastructure;Snipers%2C+copytraders%2C+arbitrage+engines;Shipping+on-chain+since+2021" alt="typing" />
 </a>
@@ -45,8 +47,6 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 ## Stack
 
 <img src="https://github.com/0xSoaR/0xSoaR/blob/main/preview-logos.png?raw=true"/>
-
-<img src="https://github.com/0xSoaR/0xSoaR/blob/main/animated-line-image-0015.gif?raw=true"/>
 
 <div align="center">
 
