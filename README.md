@@ -33,7 +33,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YOURUSER/YOURUSER/main/assets/marquee-services.svg" width="100%" alt="Services ticker" />
+  <img src="https://raw.githubusercontent.com/0xSoaR/0xSoaR/main/assets/marquee-services.svg" width="100%" alt="Services ticker" />
 </div>
 
 <br />
