@@ -74,8 +74,6 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 | **`arb-router`** | Cross-DEX path finder with atomic bundle execution | `Rust` |
 | **`mint-studio`** | No-code NFT minting + allowlist tooling | `Next.js` `Metaplex` |
 
-<sub>→ most repos are private. Ask, and I'll walk you through the architecture.</sub>
-
 <br />
 
 ## Currently
