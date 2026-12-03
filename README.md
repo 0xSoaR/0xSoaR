@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9945FF,100:14F195&height=200&section=header&text=YOURUSER&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Blockchain%20Developer%20%C2%B7%20Solana%20%C2%B7%20Trading%20Bots&descAlignY=56&descSize=17&animation=fadeIn" width="100%" alt="0xSoaR — Blockchain Developer" />
-
 <a href="https://github.com/0xSoaR">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=14F195&center=true&vCenter=true&width=900&lines=I+build+bots+that+beat+the+block.;Solana+%C2%B7+NFT+%C2%B7+DeFi+infrastructure;Snipers%2C+copytraders%2C+arbitrage+engines;Shipping+on-chain+since+2021" alt="typing" />
 </a>
