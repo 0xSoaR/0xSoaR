@@ -46,6 +46,8 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 <img src="https://github.com/0xSoaR/0xSoaR/blob/main/preview-logos.png?raw=true"/>
 
+[https://github.com/0xSoaR/0xSoaR/blob/main/preview-logos.png?raw=true](https://github.com/0xSoaR/0xSoaR/blob/main/animated-line-image-0015.gif?raw=true)
+
 <div align="center">
 
 <br /><br />
