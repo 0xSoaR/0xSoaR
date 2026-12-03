@@ -1,9 +1,9 @@
 <!--
   ┌──────────────────────────────────────────────────────────────┐
   │  BEFORE YOU PUBLISH — replace these placeholders:            │
-  │    YOURUSER        → your GitHub username                    │
-  │    YOURHANDLE      → your Telegram / X handle                │
-  │    you@example.com → your email                              │
+  │    0xSoaR        → your GitHub username                    │
+  │    0xSoaR      → your Telegram / X handle                │
+  │    0xsoar@gmail.com → your email                              │
   │  See SETUP.md for the 5-minute checklist.                    │
   └──────────────────────────────────────────────────────────────┘
 -->
@@ -105,7 +105,7 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 ```python
 class BlockchainDeveloper:
-    name      = "YOURUSER"
+    name      = "0xSoaR"
     since     = 2021
     location  = "UTC+2"
     languages = ["Python", "JavaScript", "TypeScript", "Rust"]
@@ -128,10 +128,10 @@ class BlockchainDeveloper:
 
 <div align="center">
 
-<a href="https://t.me/YOURHANDLE"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117" alt="Telegram" /></a>
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
-<a href="https://x.com/YOURHANDLE"><img src="https://img.shields.io/badge/X-FFFFFF?style=for-the-badge&logo=x&logoColor=0D1117&labelColor=0D1117" alt="X" /></a>
-<a href="https://discord.com/users/YOURHANDLE"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117" alt="Discord" /></a>
+<a href="https://t.me/0xSoaR"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117" alt="Telegram" /></a>
+<a href="mailto:0xSoaR@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
+<a href="https://x.com/0xSoaR"><img src="https://img.shields.io/badge/X-FFFFFF?style=for-the-badge&logo=x&logoColor=0D1117&labelColor=0D1117" alt="X" /></a>
+<a href="https://discord.com/users/0xSoaR"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117" alt="Discord" /></a>
 
 <br /><br />
 
