@@ -23,7 +23,7 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 <br />
 
-## ⚡ What I ship
+## What I ship
 
 | | Service | Stack | The point |
 | :---: | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 <br />
 
-## 🧰 Stack
+## Stack
 
 <img src="https://github.com/0xSoaR/0xSoaR/blob/main/preview-logos.png?raw=true"/>
 
@@ -62,7 +62,7 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 <br />
 
-## 🎯 Selected work
+## Selected work
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -76,7 +76,7 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 <br />
 
-## 🛠️ Currently
+## Currently
 
 ```python
 class BlockchainDeveloper:
@@ -99,7 +99,7 @@ class BlockchainDeveloper:
 
 <br />
 
-## 📬 Reach me
+## Contact
 
 <div align="center">
 
