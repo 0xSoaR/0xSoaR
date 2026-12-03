@@ -109,6 +109,4 @@ class BlockchainDeveloper:
 
 <br /><br />
 
-<i>Fastest reply on Telegram. I answer in English and Russian.</i>
-
 </div>
