@@ -63,25 +63,6 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 <br />
 
-## 🎬 Demo reel
-
-<div align="center">
-
-<!--
-  TO EMBED YOUR OWN VIDEO (plays inline on GitHub):
-  1. Open README.md in github.com's editor  →  drag & drop your .mp4 / .mov
-  2. GitHub uploads it and inserts a link like:
-       https://github.com/user-attachments/assets/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-  3. Paste that link on its OWN line, exactly here, and delete the block below.
-  HTML5 <video> tags are stripped by GitHub — the raw upload URL is the way.
--->
-
-<a href="https://github.com/user-attachments/assets/REPLACE-WITH-YOUR-VIDEO">
-  <img src="https://raw.githubusercontent.com/YOURUSER/YOURUSER/main/assets/demo-poster.svg" width="100%" alt="Watch the demo reel" />
-</a>
-
-<sub>▲ click the cover to watch — sniper latency, copytrade fills, arbitrage paths</sub>
-
 </div>
 
 <br />
