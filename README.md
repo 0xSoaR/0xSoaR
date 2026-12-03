@@ -6,6 +6,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=14F195&center=true&vCenter=true&width=900&lines=I+build+bots+that+beat+the+block.;Solana+%C2%B7+NFT+%C2%B7+DeFi+infrastructure;Snipers%2C+copytraders%2C+arbitrage+engines;Shipping+on-chain+since+2021" alt="typing" />
 </a>
 
+<img width="1200" height="200" alt="image" src="https://github.com/user-attachments/assets/4fdec7ff-f255-4404-9067-6c1ab9914a35" />
+
 <br />
 
 <img src="https://komarev.com/ghpvc/?username=0xSoaR&style=for-the-badge&color=9945FF&label=PROFILE+VIEWS" alt="views" />
