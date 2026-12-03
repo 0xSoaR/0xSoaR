@@ -96,17 +96,3 @@ class BlockchainDeveloper:
     def available_for(self) -> list[str]:
         return ["bot development", "Solana integrations", "websites & dApps"]
 ```
-
-<br />
-
-## Contact
-
-<div align="center">
-
-<a href="https://t.me/0xSoaR"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117" alt="Telegram" /></a>
-<a href="https://x.com/0xSoaR"><img src="https://img.shields.io/badge/X-FFFFFF?style=for-the-badge&logo=x&logoColor=0D1117&labelColor=0D1117" alt="X" /></a>
-<a href="https://discord.com/users/0xSoaR"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117" alt="Discord" /></a>
-
-<br /><br />
-
-</div>
