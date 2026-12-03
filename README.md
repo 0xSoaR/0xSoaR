@@ -44,6 +44,8 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 ## 🧰 Stack
 
+<img src="https://github.com/0xSoaR/0xSoaR/blob/main/preview-logos.png?raw=true"/>
+
 <div align="center">
 
 <br /><br />
