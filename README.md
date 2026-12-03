@@ -1,13 +1,3 @@
-<!--
-  ┌──────────────────────────────────────────────────────────────┐
-  │  BEFORE YOU PUBLISH — replace these placeholders:            │
-  │    0xSoaR        → your GitHub username                    │
-  │    0xSoaR      → your Telegram / X handle                │
-  │    0xsoar@gmail.com → your email                              │
-  │  See SETUP.md for the 5-minute checklist.                    │
-  └──────────────────────────────────────────────────────────────┘
--->
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9945FF,100:14F195&height=200&section=header&text=YOURUSER&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Blockchain%20Developer%20%C2%B7%20Solana%20%C2%B7%20Trading%20Bots&descAlignY=56&descSize=17&animation=fadeIn" width="100%" alt="0xSoaR — Blockchain Developer" />
@@ -23,17 +13,6 @@
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-9945FF?style=for-the-badge&labelColor=0D1117" alt="open to work" />
 <img src="https://img.shields.io/badge/TIMEZONE-UTC%2B2-0D1117?style=for-the-badge&labelColor=1F2430" alt="timezone" />
 
-</div>
-
-<br />
-
-<!-- ░░ ANIMATED LOGO MARQUEE (custom SVG, lives in assets/) ░░ -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/0xSoaR/0xSoaR/main/assets/marquee-logos.svg" width="100%" alt="Tech stack marquee" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/0xSoaR/0xSoaR/main/assets/marquee-services.svg" width="100%" alt="Services ticker" />
 </div>
 
 <br />
