@@ -87,24 +87,6 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 <br />
 
-## 📊 The numbers
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOURUSER&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14F195&icon_color=9945FF&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github" alt="stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=YOURUSER&hide_border=true&background=0D1117&stroke=1F2430&ring=9945FF&fire=14F195&currStreakNum=FFFFFF&currStreakLabel=14F195&sideNums=C9D1D9&sideLabels=8B949E&dates=6E7681" alt="streak" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSER&layout=compact&hide_border=true&bg_color=0D1117&title_color=14F195&text_color=C9D1D9&langs_count=8" alt="top langs" />
-<img height="165" src="https://github-profile-trophy.vercel.app/?username=YOURUSER&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=6&margin-h=6" alt="trophies" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOURUSER&bg_color=0D1117&color=14F195&line=9945FF&point=FFFFFF&area=true&hide_border=true&custom_title=Commit%20activity" width="100%" alt="activity graph" />
-
-</div>
-
-<br />
-
 ## 🎯 Selected work
 
 | Project | What it does | Stack |
