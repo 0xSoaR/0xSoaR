@@ -46,8 +46,6 @@ I write **Python** for speed of iteration and data work, **JavaScript / TypeScri
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,rust,nodejs,react,nextjs,express,fastapi,docker,linux,git,github,postgres,mongodb,redis,nginx,tailwind&perline=9" alt="stack" />
-
 <br /><br />
 
 <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white&labelColor=0D1117" alt="Solana" />
